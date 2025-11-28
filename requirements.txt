@@ -1,0 +1,12 @@
+fastmcp
+langchain-google-genai
+langchain-ollama
+langchain-community
+langchain-text-splitters
+langchain
+langchain-chroma
+chromadb
+python-dotenv
+langgraph
+langchain-mcp-adapters
+mcp
