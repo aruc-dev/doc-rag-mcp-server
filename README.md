@@ -187,6 +187,20 @@ Use the provided test script to verify your setup:
 python test_llm_providers.py
 ```
 
+### MCP Inspector
+
+To inspect and debug your MCP server tools and capabilities:
+```bash
+# Activate virtual environment and run MCP Inspector
+source .venv/bin/activate && npx @modelcontextprotocol/inspector /path/to/your/project/.venv/bin/python rag_mcp_server.py
+```
+
+Replace `/path/to/your/project/` with your actual project path. This will open a web interface where you can:
+- View available tools (`ingest_document` and `query_rag_store`)
+- Test tool functionality interactively
+- Debug tool schemas and responses
+- Validate your MCP server implementation
+
 ## Security
 
 - API keys are loaded from environment variables only
